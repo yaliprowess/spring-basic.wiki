@@ -6,7 +6,7 @@ Project-type : **Maven**
 
 Use the following command to clone this project,
 
-`git clone https://github.com/yaliprowess/spring-basic.git`
-`cd spring-basic`
-`mvn test`
+* `git clone https://github.com/yaliprowess/spring-basic.git` </br>
+* `cd spring-basic` </br>
+* `mvn test`</br>
 
