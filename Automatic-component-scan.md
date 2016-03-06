@@ -13,3 +13,9 @@ Remove the bean(readerService,restClient) registration from the configuration fi
 **application-context.xml**
 
 `<context:component-scan base-package="com.yaliprowess.spring.session.basic"/>`
+
+
+@Service – Annotate bean at service layer
+@Controller – Annotate bean at presentation layer
+@Repository – Annotate bean at persistence layer
+@Component – Commonly used across application, Utility classes. 
