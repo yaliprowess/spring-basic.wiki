@@ -4,7 +4,8 @@
 
 `git checkout 3e86add297985e79e31aa22a43e1ebd0b52657fd`
 
-Find the changes
+**Find the changes**
+
 `<!-- Property file loader with spring profiles-->`
 	`<beans>`
               `<!-- Default Dev env-->`
@@ -22,5 +23,8 @@ Find the changes
 		`</bean>`
 	`</beans>`
 
-Run the application : `mvn test` //The dev profile will be taken as default
-                      `mvn test -Dspring.profiles.active=test` // Choose the test environemnt
+**Run the application**: </br>
+
+`mvn test` //The dev profile will be taken as default </br>
+
+`mvn test -Dspring.profiles.active=test` // Choose the test environemnt </br>
