@@ -7,16 +7,16 @@
 **Find the changes**
 
 `<!-- Property file loader with spring profiles-->`
+
 	`<beans>`
-              `<!-- Default Dev env-->`
+		`<!-- Default profile as dev-->`
 		`<bean id="placeholderConfig"`
 			`class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer">`
 			`<property name="location" value="classpath:application-dev.properties" />`
 		`</bean>`
-	`</beans>`
-		 
+	`</beans>		 `
 	`<beans profile="test">`
-              `<!-- Test env-->`
+		`<!-- Test profile-->`
 		`<bean id="placeholderConfig"`
 			`class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer">`
 			`<property name="location" value="classpath:application-test.properties" />`
