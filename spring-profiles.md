@@ -1,11 +1,13 @@
 # Different spring configurations for different environments
 
-`git checkout https://github.com/yaliprowess/spring-basic/commit/3e86add297985e79e31aa22a43e1ebd0b52657fd`
+[Spring Profile commit](https://github.com/yaliprowess/spring-basic/commit/3e86add297985e79e31aa22a43e1ebd0b52657fd)
+
+`git checkout 3e86add297985e79e31aa22a43e1ebd0b52657fd`
 
 Find the changes
 `<!-- Property file loader with spring profiles-->`
 	`<beans>`
-<!-- Default Dev env-->
+              `<!-- Default Dev env-->`
 		`<bean id="placeholderConfig"`
 			`class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer">`
 			`<property name="location" value="classpath:application-dev.properties" />`
@@ -13,7 +15,7 @@ Find the changes
 	`</beans>`
 		 
 	`<beans profile="test">`
-<!-- Test env-->
+              `<!-- Test env-->`
 		`<bean id="placeholderConfig"`
 			`class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer">`
 			`<property name="location" value="classpath:application-test.properties" />`
