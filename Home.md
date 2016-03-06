@@ -16,3 +16,4 @@ Topics
 * [Bean Initialization , FactoryBean](https://github.com/yaliprowess/spring-basic/wiki/InitializingBean-,-FactoryBean)
 * [Annotation-autowire](https://github.com/yaliprowess/spring-basic/wiki/Annotation-autowire)
 * [Property Place holder ](https://github.com/yaliprowess/spring-basic/wiki/property-placeholder)
+* [Component scan](https://github.com/yaliprowess/spring-basic/wiki/Automatic-component-scan)
